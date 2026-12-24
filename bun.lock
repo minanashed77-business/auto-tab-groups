@@ -737,7 +737,7 @@
 
     "shebang-regex": ["shebang-regex@3.0.0", "", {}, "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A=="],
 
-    "shell-quote": ["shell-quote@1.7.3", "", {}, "sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw=="],
+    "shell-quote": ["shell-quote@https://patch.socket.dev/patch/npm/shell-quote/1.7.3/d62c42f9-1470-478e-b51f-5e5548f9f255/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz", {}, "sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ=="],
 
     "shellwords": ["shellwords@0.1.1", "", {}, "sha512-vFwSUfQvqybiICwZY5+DAWIPLKsWO31Q91JSKl3UYv+K5c2QRPzn0qzec6QPu1Qc9eHYItiP3NdJqNVqetYAww=="],
 
